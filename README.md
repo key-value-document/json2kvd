@@ -52,7 +52,7 @@ json2kvd --reverse values.kvd
 
 ```toml
 [dependencies]
-json2kvd = "1.1.0"
+json2kvd = "1.1.1"
 ```
 
 ```rust
